@@ -1,0 +1,7 @@
+stages:
+  track_apod:
+    cmd: dvc add data/apod_data.csv
+    deps:
+      - data/apod_data.csv
+    outs:
+      - data/apod_data.csv
